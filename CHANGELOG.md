@@ -2,6 +2,11 @@
 
 All notable changes to this Home Assistant add-on are documented in this file.
 
+## 3.0.6
+
+- Home Assistant: Removed two deprecated MQTT discovery options for tilt-capable covers to avoid deprecation warnings in Home Assistant 2026.12. The tilt range remains 0 (closed) to 100 (open); MQTT topics and entity IDs are unchanged. (#40)
+- Tests: Updated the MQTT discovery regression test to verify that the legacy options are no longer published.
+
 ## 3.0.5
 
 - Dependencies: Updated MQTT.js to 5.16.1 and its transitive dependencies `ws` to 8.22.2 and `ip-address` to 10.7.6 to resolve known production dependency vulnerabilities.
