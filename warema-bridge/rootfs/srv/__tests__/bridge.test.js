@@ -104,8 +104,8 @@ describe('bridge.js', () => {
     expect(payload.tilt_command_topic).toBe('warema/12345/set_tilt');
     expect(payload.tilt_min).toBe(0);
     expect(payload.tilt_max).toBe(100);
-    expect(payload.tilt_closed_value).toBe(0);
-    expect(payload.tilt_opened_value).toBe(100);
+    expect(payload).not.toHaveProperty('tilt_closed_value');
+    expect(payload).not.toHaveProperty('tilt_opened_value');
   });
 
   test('registerDevice should ignore device in ignoredDevices', () => {
