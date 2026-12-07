@@ -195,8 +195,6 @@ const createBaseDevice = (serialNumber) => ({
 const createTiltConfig = () => ({
   tilt_status_topic: 'tilt',
   tilt_command_topic: 'set_tilt',
-  tilt_closed_value: 0,
-  tilt_opened_value: 100,
   tilt_min: 0,
   tilt_max: 100,
 });
