@@ -1,11 +1,11 @@
 {
   "dependencies": {
-    "mqtt": "~5.16.1",
+    "mqtt": "~5.17.0",
     "warema-wms-venetian-blinds": "^2.0.5"
   },
   "devDependencies": {
     "jest": "^30.5.2",
-    "sinon": "^21.0.0"
+    "sinon": "^22.1.0"
   },
   "scripts": {
     "start": "node bridge.js",
